@@ -1,0 +1,25 @@
+Copyright (c) 2026 Tom Andrews. All rights reserved.
+
+The source code in this repository is made publicly viewable for reference and
+transparency only. No license or permission is granted to any person to use,
+copy, modify, merge, publish, distribute, sublicense, or sell any part of this
+software, in whole or in part, without the prior written permission of the
+copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+Third-party components
+
+This repository bundles a static build of FFmpeg (src/cardhand/resources/ffmpeg)
+for proxy transcoding. FFmpeg is a separate work, not covered by the license
+above, and remains the property of the FFmpeg project and its contributors. It
+is distributed under its own terms (LGPL/GPL, depending on the build). See
+https://ffmpeg.org/legal.html for details. The "All rights reserved" terms above
+apply only to the original code authored in this repository.

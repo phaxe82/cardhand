@@ -1,5 +1,10 @@
 # Cardhand
 
+![Platform](https://img.shields.io/badge/platform-macOS%2011%2B-lightgrey?logo=apple)
+![Architecture](https://img.shields.io/badge/arch-universal2%20(arm64%20%2B%20x86__64)-success)
+![Release](https://img.shields.io/github/v/release/phaxe82/cardhand)
+![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
+
 A Mac app that does the work of an edit assistant at the start of a DaVinci Resolve project:
 
 - Drop footage on the window.
