@@ -5,6 +5,8 @@
 ![Release](https://img.shields.io/github/v/release/phaxe82/cardhand)
 ![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
 
+![Cardhand — drop footage to ingest into DaVinci Resolve](docs/screenshot.png)
+
 A Mac app that does the work of an edit assistant at the start of a DaVinci Resolve project:
 
 - Drop footage on the window.
