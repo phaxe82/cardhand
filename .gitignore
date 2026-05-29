@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.env
+build/
+dist/
+.DS_Store
+
+# py2app artifacts
+*.app/
+setup.py
+
+# Local working files
+claude/scratch/
+
+# Test footage (don't commit large binaries)
+test_footage/
+*.mov
+*.mp4
+*.mxf
+*.braw
+
+# But DO commit the bundled ffmpeg binary in resources
+!src/ingest/resources/ffmpeg
+
+# IDE
+.idea/
+.vscode/

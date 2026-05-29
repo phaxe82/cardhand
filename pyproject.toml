@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cardhand"
+version = "0.1.0"
+description = "Mac app that ingests raw footage into DaVinci Resolve: standard editorial folders, project + bins, ffmpeg-generated ProRes Proxy media, and proxy linking."
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [
+    { name = "Tom Andrews" },
+]
+license = { text = "Proprietary" }
+dependencies = [
+    "PySide6>=6.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "py2app>=0.28",
+    "pytest>=8",
+    "ruff>=0.4",
+]
+
+[project.scripts]
+cardhand = "cardhand.__main__:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cardhand = ["resources/*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
